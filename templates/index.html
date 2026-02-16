@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YOLO Detection App</title>
+</head>
+<body>
+
+    <h2>Webcam Detection</h2>
+    <a href="/start_webcam">
+        <button>Start Webcam</button>
+    </a>
+
+    <hr>
+
+    <h2>Upload Video for Detection</h2>
+    <form action="/upload" method="post" enctype="multipart/form-data">
+        <input type="file" name="video" accept="video/*">
+        <button type="submit">Upload & Process</button>
+    </form>
+
+    {% if processed_video %}
+        <h3>Processed Video:</h3>
+        <video width="640" controls>
+            <source src="{{ processed_video }}" type="video/mp4">
+        </video>
+    {% endif %}
+
+</body>
+</html>

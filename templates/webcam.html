@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Webcam</title>
+</head>
+<body>
+
+    <h2>Live Webcam Detection</h2>
+    <img src="{{ url_for('video_feed') }}" width="640">
+
+    <br><br>
+
+    <a href="/stop_webcam">
+        <button>Stop Webcam</button>
+    </a>
+
+</body>
+</html>
